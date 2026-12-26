@@ -20,6 +20,7 @@ import { RepertoirePage } from './pages/RepertoirePage';
 import { PageHeader } from './components/PageHeader';
 import { AppNav } from './components/AppNav';
 import { SyncToast } from './components/SyncToast';
+import { WebMcpTools } from './components/WebMcpTools';
 
 function AppShell() {
   return (
@@ -28,6 +29,7 @@ function AppShell() {
       <AppNav />
       <div className="app-content" id="main-content" tabIndex={-1}><Outlet /></div>
       <SyncToast />
+      <WebMcpTools />
     </div>
   );
 }
